@@ -29,12 +29,33 @@
 		542B82A92F31E2190017EAC4 /* TodoListUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TodoListUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		542B82942F31E2170017EAC4 /* TodoList */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TodoList;
-			sourceTree = "<group>";
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		542B82EE2F31E3930017EAC4 /* Exceptions for "TodoList" folder in "TodoList" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Models/ItemModel.swift,
+				TodoListApp.swift,
+				ViewModels/ListViewModel.swift,
+				Views/AddView.swift,
+				Views/LaunchScreen.storyboard,
+				Views/ListRowView.swift,
+				Views/ListView.swift,
+				Views/NoItemsView.swift,
+			);
+			target = 542B82912F31E2170017EAC4 /* TodoList */;
 		};
+		542B82EF2F31E3930017EAC4 /* Exceptions for "TodoList" folder in "TodoListUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				TodoListApp.swift,
+			);
+			target = 542B82A82F31E2190017EAC4 /* TodoListUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
 		542B82A22F31E2190017EAC4 /* TodoListTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TodoListTests;
@@ -43,6 +64,15 @@
 		542B82AC2F31E2190017EAC4 /* TodoListUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TodoListUITests;
+			sourceTree = "<group>";
+		};
+		542B82EA2F31E3930017EAC4 /* TodoList */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				542B82EE2F31E3930017EAC4 /* Exceptions for "TodoList" folder in "TodoList" target */,
+				542B82EF2F31E3930017EAC4 /* Exceptions for "TodoList" folder in "TodoListUITests" target */,
+			);
+			path = TodoList;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +105,7 @@
 		542B82892F31E2170017EAC4 = {
 			isa = PBXGroup;
 			children = (
-				542B82942F31E2170017EAC4 /* TodoList */,
+				542B82EA2F31E3930017EAC4 /* TodoList */,
 				542B82A22F31E2190017EAC4 /* TodoListTests */,
 				542B82AC2F31E2190017EAC4 /* TodoListUITests */,
 				542B82932F31E2170017EAC4 /* Products */,
@@ -106,9 +136,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				542B82942F31E2170017EAC4 /* TodoList */,
 			);
 			name = TodoList;
 			packageProductDependencies = (
@@ -155,6 +182,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				542B82AC2F31E2190017EAC4 /* TodoListUITests */,
+				542B82EA2F31E3930017EAC4 /* TodoList */,
 			);
 			name = TodoListUITests;
 			packageProductDependencies = (
@@ -400,6 +428,7 @@
 				DEVELOPMENT_TEAM = 6ML8YXLYC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Do Stuff";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +461,7 @@
 				DEVELOPMENT_TEAM = 6ML8YXLYC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Do Stuff";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
